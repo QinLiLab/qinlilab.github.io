@@ -2,7 +2,7 @@
 name: Shengyi Lu
 image: images/team/shengyi.jpg
 role: phd
-group: current
+group: alumni
 aliases:
   - Shengyi Lu
   - S. Lu

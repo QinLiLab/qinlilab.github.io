@@ -2,7 +2,7 @@
 name: Shizhuo Mu
 image: images/team/shizhuo.jpg
 role: phd
-group: current
+group: alumni
 aliases:
   - Shizhuo Mu
   - S. Mu

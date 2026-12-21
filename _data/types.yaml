@@ -26,6 +26,10 @@ rotation:
   icon: fa-solid fa-graduation-cap
   description: Rotation Student
 
+research-associate:
+  icon: fa-solid fa-flask
+  description: Research Associate
+
 programmer:
   icon: fa-solid fa-code
   description: Programmer

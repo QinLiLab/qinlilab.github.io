@@ -1,5 +1,33 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.65215/LTSpreprints.2026.09.10.000335
+  title: Atlas of cell type-specific post-transcriptional genetic impacts in immune-related diseases
+  authors:
+  - "Ting Zhang#"
+  - "Hui Chen#"
+  - "Shuxin Chen#"
+  - "Ruofan Ding"
+  - "Dinglin Luo"
+  - "Xudong Zou"
+  - "Kewei Xiong"
+  - "Yinuo Wang"
+  - "Xing Li"
+  - "Shibin Hu"
+  - "Jian Yang"
+  - "Gao Wang"
+  - "Stephen Montgomery"
+  - "<u>Qin Li*</u>"
+  - "Lei Li*"
+  publisher: Nature Genetics (in press)
+  date: '2026-12-20'
+  link: https://doi.org/10.65215/LTSpreprints.2026.09.10.000335
+  tags:
+  - Post-transcriptional regulation
+  - Immune-related diseases
+  - Genetic variation
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1038/s41588-025-02430-9
   title: ADAR1 editing is necessary for only a small subset of cytosolic dsRNAs to evade MDA5-mediated autoimmunity
   authors:

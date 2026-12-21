@@ -207,3 +207,156 @@
     - SARS-CoV-2
     - Antiviral immunity
 
+- id: doi:10.1158/2159-8290.CD-16-0058
+  type: paper
+  tags:
+    - ASH1L
+    - Histone methylation
+    - MLL leukemia
+    - Epigenetics
+
+- id: doi:10.1016/j.ydbio.2016.02.034
+  type: paper
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S0012160615302645-gr1.jpg
+  tags:
+    - Xenopus
+    - Genomics
+    - Database
+
+- id: doi:10.1016/j.celrep.2017.06.085
+  type: paper
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124717309336-fx1_lrg.jpg
+  tags:
+    - DDX6
+    - Interferon-stimulated genes
+    - Innate immunity
+
+- id: doi:10.1186/s13059-017-1301-4
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs13059-017-1301-4/MediaObjects/13059_2017_1301_Fig1_HTML.gif
+  tags:
+    - ADAR1
+    - RNA editing
+    - Protein recoding
+
+- id: doi:10.1038/nature24277
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fnature24277/MediaObjects/41586_2017_Article_BFnature24277_Fig1_HTML.jpg
+  tags:
+    - GTEx
+    - eQTL
+    - Genetic variation
+
+- id: doi:10.1038/nature24265
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fnature24265/MediaObjects/41586_2017_Article_BFnature24265_Fig1_HTML.jpg
+  tags:
+    - GTEx
+    - X chromosome inactivation
+
+- id: doi:10.1038/nature24267
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fnature24267/MediaObjects/41586_2017_Article_BFnature24267_Fig1_HTML.jpg
+  tags:
+    - GTEx
+    - Rare variants
+    - Gene expression
+
+- id: doi:10.1101/gr.216754.116
+  type: paper
+  image: https://genome.cshlp.org/content/genome/27/11/1859/F1.large.jpg
+  tags:
+    - GTEx
+    - trans-eQTL
+    - Mediation analysis
+
+- id: doi:10.1038/ng.3969
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fng.3969/MediaObjects/41588_2017_Article_BFng3969_Fig1_HTML.jpg
+  tags:
+    - GTEx
+    - eGTEx
+    - Functional genomics
+
+- id: doi:10.1038/s41592-018-0017-z
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41592-018-0017-z/MediaObjects/41592_2018_17_Fig1_HTML.jpg
+  tags:
+    - ADAR
+    - RNA editing
+    - Site-directed RNA editing
+
+- id: doi:10.1016/j.cell.2018.07.046
+  type: paper
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S0092867418309747-fx1_lrg.jpg
+  tags:
+    - THO complex
+    - Synapse development
+    - Dopamine neurons
+
+- id: doi:10.1038/s41587-019-0013-6
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41587-019-0013-6/MediaObjects/41587_2019_13_Fig1_HTML.png
+  tags:
+    - ADAR
+    - RNA editing
+    - Site-directed RNA editing
+    - Antisense oligonucleotides
+
+- id: doi:10.1073/pnas.1811768116
+  type: paper
+  image: https://www.pnas.org/cms/10.1073/pnas.1811768116/asset/b522ebd7-9b0e-4828-82d5-e39d67154b80/assets/graphic/pnas.1811768116fig01.jpeg
+  tags:
+    - ADAR
+    - RNA editing
+    - Drosophila
+    - Neurons
+
+- id: doi:10.1038/s41593-019-0463-7
+  type: paper
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41593-019-0463-7/MediaObjects/41593_2019_463_Fig1_HTML.png
+  tags:
+    - RNA editing
+    - Schizophrenia
+    - Genetic variation
+
+- id: doi:10.1016/j.celrep.2020.107654
+  type: paper
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124720306070-fx1_lrg.jpg
+  tags:
+    - ADAR
+    - RNA editing
+    - trans regulators
+    - Drosophila
+
+- id: doi:10.1126/science.aaz1776
+  type: paper
+  image: https://www.science.org/cms/asset/99409a7c-7632-4659-8e30-195604fed760/369_1318_fa.gif
+  tags:
+    - GTEx
+    - eQTL
+    - Genetic variation
+
+- id: doi:10.1126/science.aaz8528
+  type: paper
+  image: https://www.science.org/cms/asset/b17d5a21-8fc3-423d-96fb-5cfb0ab852d1/369_aaz8528_fa.gif
+  tags:
+    - GTEx
+    - eQTL
+    - Cell type specificity
+
+- id: doi:10.1016/j.cell.2020.08.036
+  type: paper
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S0092867420310783-fx1_lrg.jpg
+  tags:
+    - GTEx
+    - Proteomics
+
+- id: doi:10.1016/j.cell.2021.03.050
+  type: paper
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S0092867421003810-fx1_lrg.jpg
+  tags:
+    - GTEx
+    - lncRNA
+    - Complex disease
+

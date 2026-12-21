@@ -43,10 +43,30 @@
 - id: doi:10.64898/2026.06.07.730679
   type: paper
   publisher: bioRxiv
+  authors:
+    - "Jie Chen"
+    - "ZongChao Mo"
+    - "Sixing Chen"
+    - "Xi Wang"
+    - "Tiffany Hsu"
+    - "Celia Torres"
+    - "Kathy Fange Liu"
+    - "Sun Hur"
+    - "<u>Qin Li*</u>"
+    - "Roger A Greenberg*"
 
 - id: doi:10.64898/2026.05.26.728043
   type: paper
   publisher: bioRxiv
+  authors:
+    - "Jie Chen"
+    - "Sangin Kim"
+    - "Sixing Chen"
+    - "Zongchao Mo"
+    - "Yiyang Jiang"
+    - "Kathy Fange Liu"
+    - "<u>Qin Li*</u>"
+    - "Roger A Greenberg*"
 
 - id: doi:10.1038/s41467-025-57556-5
   type: paper

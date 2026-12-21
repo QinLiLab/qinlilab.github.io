@@ -16,7 +16,7 @@
   - "Jian Yang"
   - "Gao Wang"
   - "Stephen Montgomery"
-  - "<u>Qin Li#</u>"
+  - "<b>Qin Li#</b>"
   - "Lei Li#"
   publisher: Nature Genetics (in press)
   date: '2026-12-20'
@@ -40,7 +40,7 @@
   - "Celia Torres"
   - "Kathy Fange Liu"
   - "Sun Hur"
-  - "<u>Qin Li#</u>"
+  - "<b>Qin Li#</b>"
   - "Roger A Greenberg#"
   publisher: bioRxiv
   date: '2026-06-08'
@@ -48,7 +48,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-biorxiv.png
+  image: https://www.biorxiv.org/content/biorxiv/early/2026/06/07/2026.06.07.730679/F1.large.jpg
 - id: doi:10.64898/2026.05.26.728043
   title: "rDNA breaks activate dsRNA pattern recognition through sense-antisense transcription"
   authors:
@@ -58,7 +58,7 @@
   - "<b>Zongchao Mo</b>"
   - "Yiyang Jiang"
   - "Kathy Fange Liu"
-  - "<u>Qin Li#</u>"
+  - "<b>Qin Li#</b>"
   - "Roger A Greenberg#"
   publisher: bioRxiv
   date: '2026-05-28'
@@ -66,7 +66,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-biorxiv.png
+  image: https://www.biorxiv.org/content/biorxiv/early/2026/05/28/2026.05.26.728043/F1.large.jpg
 - id: doi:10.1016/j.celrep.2025.116166
   title: "Alternatively spliced isoforms of IRF7 differentially regulate interferon expression to tune response to viral infection"
   authors:
@@ -77,7 +77,7 @@
   - "Rhiannon McCracken"
   - "Simon Boudreault"
   - "Mathieu Quesnel-Vallieres"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Sara Cherry"
   - "Kristen W Lynch"
   publisher: Cell Reports
@@ -86,7 +86,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-cell-reports.png
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124725009374-fx1_lrg.jpg
 - id: doi:10.1038/s41467-025-57556-5
   title: "Structure-function relationship of ASH1L and histone H3K36 and H3K4 methylation"
   authors:
@@ -98,7 +98,7 @@
   - "Lei Zeng"
   - "Kevin Lin"
   - "Li Zhu"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Catherine Lachance"
   - "Ruben Rosas Ospina"
   - "Qiong Tong"
@@ -127,7 +127,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-nature-communications.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-57556-5/MediaObjects/41467_2025_57556_Fig1_HTML.png
 - id: doi:10.1038/s41467-026-76741-8
   title: "Alternative tandem transcription initiation links noncoding variants to human disease through translational control"
   authors:
@@ -139,7 +139,7 @@
   - "Shuxin Chen"
   - "Feihong Weng"
   - "Yangcan Li"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Chen Yu"
   - "Lei Li"
   publisher: Nature Communications
@@ -148,7 +148,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-nature-communications.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-76741-8/MediaObjects/41467_2026_76741_Fig1_HTML.png
 - id: doi:10.1038/s41587-026-03077-5
   title: "Inducible, split base editors for in vivo cancer functional genomics"
   authors:
@@ -167,7 +167,7 @@
   - "Kiara N Berríos"
   - "Yongjun Li"
   - "Evan W Weber"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Christopher R Vakoc"
   - "Andy J Minn"
   - "Rahul M Kohli"
@@ -178,7 +178,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-nature-biotechnology.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41587-026-03077-5/MediaObjects/41587_2026_3077_Fig1_HTML.png
 - id: doi:10.1016/j.isci.2025.114615
   title: "Identification of ADAR1i-124: The first effective A-to-I RNA editing inhibitor with promising cancer therapeutic potential"
   authors:
@@ -189,7 +189,7 @@
   - "Jessie Villanueva"
   - "Emmanuel Skordalakes"
   - "Joseph M Salvino"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Kazuko Nishikura"
   publisher: iScience
   date: '2026-01-02'
@@ -197,7 +197,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-iscience.png
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2589004225028767-fx1_lrg.jpg
 - id: doi:10.1161/CIRCRESAHA.125.326277
   title: "Endothelial ADAR1 Deficit Induces the NOCT-IRF7 Axis in Pulmonary Hypertension"
   authors:
@@ -218,7 +218,7 @@
   - "Rajan Saggar"
   - "John Sembrat"
   - "Qingde Wang"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Andrea L Frump"
   - "Tim Lahm"
   - "Alexandra L McCubbrey"
@@ -235,7 +235,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-circulation-research.png
+  image: https://www.ahajournals.org/cms/asset/7572407b-762c-4ce0-9d4b-0c42a84f17b8/circresaha.125.326277.fig09.jpg
 - id: doi:10.1161/CIRCRESAHA.125.326235
   title: "Deficiency of Smooth Muscle Adar1 Exacerbates Vascular Remodeling and Pulmonary Hypertension"
   authors:
@@ -246,7 +246,7 @@
   - "Yu Liu"
   - "Tim Klouda"
   - "Yan Li"
-  - "<u>Qin Li</u>"
+  - "<b>Qin Li</b>"
   - "Yuan Hao"
   - "Valerie Schumacher"
   - "Helena A Turton"
@@ -274,12 +274,12 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-circulation-research.png
+  image: https://www.ahajournals.org/cms/asset/60e80e7b-a58c-4bdb-a95d-786a81fddba3/circresaha.125.326235.fig08.jpg
 - id: doi:10.1038/s41588-025-02430-9
   title: ADAR1 editing is necessary for only a small subset of cytosolic dsRNAs to evade MDA5-mediated autoimmunity
   authors:
   - Tao Sun*
-  - <u>Qin Li*</u>
+  - <b>Qin Li*</b>
   - Jonathan M. Geisinger
   - Shi-Bin Hu
   - Boming Fan
@@ -299,7 +299,7 @@
   title: Smooth muscle expression of RNA editing enzyme ADAR1 controls activation of the RNA sensor MDA5 in atherosclerosis
   authors:
   - Chad S Weldy
-  - <u>Qin Li</u>
+  - <b>Qin Li</b>
   - João P Monteiro
   - Tim S Peters
   - Hongchao Guo
@@ -326,7 +326,7 @@
   orcid: 0000-0002-8948-2717
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-nature-cardiovascular-research.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44161-025-00710-5/MediaObjects/44161_2025_710_Fig1_HTML.png
 - id: doi:10.1126/sciimmunol.adk0412
   title: GGNBP2 regulates MDA5 sensing triggered by self double-stranded RNA following loss of ADAR1 editing
   authors:
@@ -337,7 +337,7 @@
   - Shi-Bin Hu
   - Ankita Goradia
   - Tao Sun
-  - <u>Qin Li</u>
+  - <b>Qin Li</b>
   - Iva Nikolic
   - Jin Billy Li
   - Miguel Fidalgo
@@ -350,11 +350,11 @@
   orcid: 0000-0002-8948-2717
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-science-immunology.png
+  image: https://www.science.org/cms/asset/2c807c1d-37ae-4015-8d35-bf5708bf2040/sciimmunol.adk0412-keyimage.gif
 - id: doi:10.1038/s41586-022-05052-x
   title: RNA editing underlies genetic risk of common inflammatory diseases
   authors:
-  - <u>Qin Li</u>
+  - <b>Qin Li</b>
   - Michael J. Gloudemans
   - Jonathan M. Geisinger
   - Boming Fan
@@ -388,7 +388,7 @@
   - Xin Liu
   - Tao Sun
   - Anna Shcherbina
-  - <u>Qin Li</u>
+  - <b>Qin Li</b>
   - Inga Jarmoskaite
   - Kalli Kappel
   - Gokul Ramaswami
@@ -407,7 +407,7 @@
   authors:
   - Emily C. Freund
   - Anne L. Sapiro
-  - <u>Qin Li</u>
+  - <b>Qin Li</b>
   - Sandra Linder
   - James J. Moresco
   - John R. Yates
@@ -418,12 +418,12 @@
   orcid: 0000-0002-8948-2717
   plugin: orcid.py
   file: orcid.yaml
-  image: images/citations/journal-cell-reports.png
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124720306094-fx1_lrg.jpg
 - id: doi:10.1038/nature24041
   title: Dynamic landscape and regulation of RNA editing in mammals
   authors:
   - Meng How Tan*
-  - <u>Qin Li*</u>
+  - <b>Qin Li*</b>
   - Raghuvaran Shanmugam
   - Robert Piskol
   - Jennefer Kohler
@@ -474,7 +474,7 @@
   - Thomas Hagan
   - Florian Wimmers
   - Katharine Floyd
-  - <u>Qin Li</u>
+  - <b>Qin Li</b>
   - Erika V. Valore
   - Yanli Wang
   - Meera Trisal

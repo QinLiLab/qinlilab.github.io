@@ -15,7 +15,7 @@
     - "Jian Yang"
     - "Gao Wang"
     - "Stephen Montgomery"
-    - "<u>Qin Li#</u>"
+    - "<b>Qin Li#</b>"
     - "Lei Li#"
   publisher: Nature Genetics (in press)
   date: '2026-12-20'
@@ -27,27 +27,27 @@
   type: paper
 
 - id: doi:10.1038/s41467-026-76741-8
-  image: images/citations/journal-nature-communications.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-76741-8/MediaObjects/41467_2026_76741_Fig1_HTML.png
   type: paper
 
 - id: doi:10.1038/s41587-026-03077-5
-  image: images/citations/journal-nature-biotechnology.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41587-026-03077-5/MediaObjects/41587_2026_3077_Fig1_HTML.png
   type: paper
 
 - id: doi:10.1016/j.isci.2025.114615
-  image: images/citations/journal-iscience.png
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2589004225028767-fx1_lrg.jpg
   type: paper
 
 - id: doi:10.1161/CIRCRESAHA.125.326277
-  image: images/citations/journal-circulation-research.png
+  image: https://www.ahajournals.org/cms/asset/7572407b-762c-4ce0-9d4b-0c42a84f17b8/circresaha.125.326277.fig09.jpg
   type: paper
 
 - id: doi:10.1161/CIRCRESAHA.125.326235
-  image: images/citations/journal-circulation-research.png
+  image: https://www.ahajournals.org/cms/asset/60e80e7b-a58c-4bdb-a95d-786a81fddba3/circresaha.125.326235.fig08.jpg
   type: paper
 
 - id: doi:10.64898/2026.06.07.730679
-  image: images/citations/journal-biorxiv.png
+  image: https://www.biorxiv.org/content/biorxiv/early/2026/06/07/2026.06.07.730679/F1.large.jpg
   type: paper
   publisher: bioRxiv
   authors:
@@ -59,11 +59,11 @@
     - "Celia Torres"
     - "Kathy Fange Liu"
     - "Sun Hur"
-    - "<u>Qin Li#</u>"
+    - "<b>Qin Li#</b>"
     - "Roger A Greenberg#"
 
 - id: doi:10.64898/2026.05.26.728043
-  image: images/citations/journal-biorxiv.png
+  image: https://www.biorxiv.org/content/biorxiv/early/2026/05/28/2026.05.26.728043/F1.large.jpg
   type: paper
   publisher: bioRxiv
   authors:
@@ -73,15 +73,15 @@
     - "<b>Zongchao Mo</b>"
     - "Yiyang Jiang"
     - "Kathy Fange Liu"
-    - "<u>Qin Li#</u>"
+    - "<b>Qin Li#</b>"
     - "Roger A Greenberg#"
 
 - id: doi:10.1038/s41467-025-57556-5
-  image: images/citations/journal-nature-communications.png
+  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-57556-5/MediaObjects/41467_2025_57556_Fig1_HTML.png
   type: paper
 
 - id: doi:10.1016/j.celrep.2025.116166
-  image: images/citations/journal-cell-reports.png
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124725009374-fx1_lrg.jpg
   type: paper
 
 - id: doi:10.1038/nature24041

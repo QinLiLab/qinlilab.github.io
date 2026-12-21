@@ -36,6 +36,18 @@
     - Noncoding variants
     - Translational control
     - Genetic variation
+  authors:
+    - "Xudong Zou*"
+    - "Wei Wang*"
+    - "Yinuo Wang*"
+    - "Hui Chen*"
+    - "Xing Li"
+    - "Shuxin Chen"
+    - "Feihong Weng"
+    - "Yangcan Li"
+    - "<b>Qin Li</b>"
+    - "Chen Yu#"
+    - "Lei Li#"
 
 - id: doi:10.1038/s41587-026-03077-5
   image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41587-026-03077-5/MediaObjects/41587_2026_3077_Fig1_HTML.png
@@ -72,6 +84,35 @@
     - Pulmonary hypertension
     - Endothelial cells
     - IRF7
+  authors:
+    - "Chen-Shan Chen Woodcock*"
+    - "Giovanni Maroli*"
+    - "Hyunbum Kim*"
+    - "Yi Yin Tai"
+    - "Ying Tang"
+    - "Satoshi Okawa"
+    - "Rami Homsi"
+    - "Yunhye Kim"
+    - "Shu-Ting Cho"
+    - "Siyi Jiang"
+    - "Caroline Chauvet"
+    - "Bing Wang"
+    - "Yassmin Al Aaraj"
+    - "Robert Lafyatis"
+    - "Rajan Saggar"
+    - "John Sembrat"
+    - "Qingde Wang"
+    - "<b>Qin Li</b>"
+    - "Andrea L Frump"
+    - "Tim Lahm"
+    - "Alexandra L McCubbrey"
+    - "Tatiana V Kudryashova"
+    - "Elena A Goncharova"
+    - "Seyed Mehdi Nouraie"
+    - "Thomas Bertero"
+    - "Ke Yuan#"
+    - "Soni S Pullamsetti#"
+    - "Stephen Y Chan#"
 
 - id: doi:10.1161/CIRCRESAHA.125.326235
   image: https://www.ahajournals.org/cms/asset/60e80e7b-a58c-4bdb-a95d-786a81fddba3/circresaha.125.326235.fig08.jpg
@@ -81,6 +122,36 @@
     - Pulmonary hypertension
     - Smooth muscle
     - Vascular remodeling
+  authors:
+    - "Yunhye Kim*"
+    - "Giovanni Maroli*"
+    - "Chen-Shan Chen Woodcock*"
+    - "Hyunbum Kim*"
+    - "Yu Liu"
+    - "Tim Klouda"
+    - "Yan Li"
+    - "<b>Qin Li</b>"
+    - "Yuan Hao"
+    - "Valerie Schumacher"
+    - "Helena A Turton"
+    - "A A Roger Thompson"
+    - "Mario Looso"
+    - "Carsten Kuenne"
+    - "Chanil Valasarajan"
+    - "Clemens Ruppert"
+    - "Theodore Avolio"
+    - "Ying Tang"
+    - "Yi-Yin Tai"
+    - "Tatiana V Kudryashova"
+    - "Elena A Goncharova"
+    - "Joseph C Wu"
+    - "Jin Billy Li"
+    - "Thomas Bertero"
+    - "Rajkumar Savai"
+    - "Benjamin A Raby"
+    - "Stephen Y Chan#"
+    - "Soni S Pullamsetti#"
+    - "Ke Yuan#"
 
 - id: doi:10.64898/2026.06.07.730679
   image: https://www.biorxiv.org/content/biorxiv/early/2026/06/07/2026.06.07.730679/F1.large.jpg
@@ -128,6 +199,38 @@
     - ASH1L
     - Histone methylation
     - Epigenetics
+  authors:
+    - "Kendra R Vann*"
+    - "Rajal Sharma*"
+    - "Chih-Chao Hsu"
+    - "Maeva Devoucoux"
+    - "Adam H Tencer"
+    - "Lei Zeng"
+    - "Kevin Lin"
+    - "Li Zhu"
+    - "<b>Qin Li</b>"
+    - "Catherine Lachance"
+    - "Ruben Rosas Ospina"
+    - "Qiong Tong"
+    - "Ka Lung Cheung"
+    - "Shuai Yang"
+    - "Soumi Biswas"
+    - "Hongwen Xuan"
+    - "Jovylyn Gatchalian"
+    - "Lorena Alamillo"
+    - "Jianlong Wang"
+    - "Suk Min Jang"
+    - "Brianna J Klein"
+    - "Yue Lu"
+    - "Patricia Ernst"
+    - "Brian D Strahl"
+    - "Scott B Rothbart"
+    - "Martin J Walsh"
+    - "Michael L Cleary"
+    - "Jacques Côté"
+    - "Xiaobing Shi"
+    - "Ming-Ming Zhou#"
+    - "Tatiana G Kutateladze#"
 
 - id: doi:10.1016/j.celrep.2025.116166
   image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124725009374-fx1_lrg.jpg
@@ -155,6 +258,36 @@
     - RNA editing
     - ADAR
     - GTEx
+  authors:
+    - "Meng How Tan*#"
+    - "<b>Qin Li*</b>"
+    - "Raghuvaran Shanmugam"
+    - "Robert Piskol"
+    - "Jennefer Kohler"
+    - "Amy N. Young"
+    - "Kaiwen Ivy Liu"
+    - "Rui Zhang"
+    - "Gokul Ramaswami"
+    - "Kentaro Ariyoshi"
+    - "Ankita Gupte"
+    - "Liam P. Keegan"
+    - "Cyril X. George"
+    - "Avinash Ramu"
+    - "Ni Huang"
+    - "Elizabeth A. Pollina"
+    - "Dena S. Leeman"
+    - "Alessandra Rustighi"
+    - "Y. P. Sharon Goh"
+    - "Ajay Chawla"
+    - "Giannino Del Sal"
+    - "Gary Peltz"
+    - "Anne Brunet"
+    - "Donald F. Conrad"
+    - "Charles E. Samuel"
+    - "Mary A. O’Connell"
+    - "Carl R. Walkley"
+    - "Kazuko Nishikura"
+    - "Jin Billy Li#"
 
 - id: doi:10.1038/s41586-022-05052-x
   type: paper
@@ -188,6 +321,17 @@
     - RNA editing
     - cis-regulation
     - CRISPR mutagenesis
+  authors:
+    - "Xin Liu*"
+    - "Tao Sun*"
+    - "Anna Shcherbina*"
+    - "<b>Qin Li</b>"
+    - "Inga Jarmoskaite"
+    - "Kalli Kappel"
+    - "Gokul Ramaswami"
+    - "Rhiju Das"
+    - "Anshul Kundaje#"
+    - "Jin Billy Li#"
 
 - id: doi:10.1101/2022.08.29.505707
   image: images/citations/2022_bioRxiv_model.png
@@ -206,6 +350,23 @@
     - Myeloid cells
     - SARS-CoV-2
     - Antiviral immunity
+  authors:
+    - "Julia Z. Adamska*"
+    - "Rohit Verma*"
+    - "Shakti Gupta"
+    - "Thomas Hagan"
+    - "Florian Wimmers"
+    - "Katharine Floyd"
+    - "<b>Qin Li</b>"
+    - "Erika V. Valore"
+    - "Yanli Wang"
+    - "Meera Trisal"
+    - "José G. Vilches-Moure"
+    - "Shankar Subramaniam"
+    - "Carl R. Walkley"
+    - "Mehul S. Suthar"
+    - "Jin Billy Li"
+    - "Bali Pulendran"
 
 - id: doi:10.1158/2159-8290.CD-16-0058
   type: paper
@@ -246,6 +407,32 @@
     - GTEx
     - eQTL
     - Genetic variation
+  authors:
+    - "GTEx Consortium"
+    - "Enhancing GTEx (eGTEx) groups"
+    - "NIH Common Fund"
+    - "NIH/NCI"
+    - "NIH/NHGRI"
+    - "NIH/NIMH"
+    - "NIH/NIDA"
+    - "Biospecimen Collection Source Site—NDRI"
+    - "Biospecimen Collection Source Site—RPCI"
+    - "Biospecimen Core Resource—VARI"
+    - "Brain Bank Repository—University of Miami Brain Endowment Bank"
+    - "Leidos Biomedical—Project Management"
+    - "ELSI Study"
+    - "Genome Browser Data Integration &Visualization—EBI"
+    - "Genome Browser Data Integration &Visualization—UCSC Genomics Institute, University of California Santa Cruz"
+    - "Lead analysts:"
+    - "Laboratory, Data Analysis &Coordinating Center (LDACC):"
+    - "NIH program management:"
+    - "Biospecimen collection:"
+    - "Pathology:"
+    - "eQTL manuscript working group:"
+    - "Alexis Battle#"
+    - "Christopher D Brown#"
+    - "Barbara E Engelhardt#"
+    - "Stephen B Montgomery#"
 
 - id: doi:10.1038/nature24265
   type: paper
@@ -253,6 +440,42 @@
   tags:
     - GTEx
     - X chromosome inactivation
+  authors:
+    - "Taru Tukiainen#"
+    - "Alexandra-Chloé Villani"
+    - "Angela Yen"
+    - "Manuel A Rivas"
+    - "Jamie L Marshall"
+    - "Rahul Satija"
+    - "Matt Aguirre"
+    - "Laura Gauthier"
+    - "Mark Fleharty"
+    - "Andrew Kirby"
+    - "Beryl B Cummings"
+    - "Stephane E Castel"
+    - "Konrad J Karczewski"
+    - "François Aguet"
+    - "Andrea Byrnes"
+    - "GTEx Consortium"
+    - "Enhancing GTEx (eGTEx) groups"
+    - "NIH Common Fund"
+    - "NIH/NCI"
+    - "NIH/NHGRI"
+    - "NIH/NIMH"
+    - "NIH/NIDA"
+    - "Biospecimen Collection Source Site—NDRI"
+    - "Biospecimen Collection Source Site—RPCI"
+    - "Biospecimen Core Resource—VARI"
+    - "Brain Bank Repository—University of Miami Brain Endowment Bank"
+    - "Leidos Biomedical—Project Management"
+    - "ELSI Study"
+    - "Genome Browser Data Integration &Visualization—EBI"
+    - "Genome Browser Data Integration &Visualization—UCSC Genomics Institute, University of California Santa Cruz"
+    - "Tuuli Lappalainen"
+    - "Aviv Regev"
+    - "Kristin G Ardlie"
+    - "Nir Hacohen"
+    - "Daniel G MacArthur#"
 
 - id: doi:10.1038/nature24267
   type: paper
@@ -261,6 +484,39 @@
     - GTEx
     - Rare variants
     - Gene expression
+  authors:
+    - "Xin Li*"
+    - "Yungil Kim*"
+    - "Emily K Tsang*"
+    - "Joe R Davis*"
+    - "Farhan N Damani"
+    - "Colby Chiang"
+    - "Gaelen T Hess"
+    - "Zachary Zappala"
+    - "Benjamin J Strober"
+    - "Alexandra J Scott"
+    - "Amy Li"
+    - "Andrea Ganna"
+    - "Michael C Bassik"
+    - "Jason D Merker"
+    - "GTEx Consortium"
+    - "Enhancing GTEx (eGTEx) groups"
+    - "NIH Common Fund"
+    - "NIH/NCI"
+    - "NIH/NHGRI"
+    - "NIH/NIMH"
+    - "NIH/NIDA"
+    - "Biospecimen Collection Source Site—NDRI"
+    - "Biospecimen Collection Source Site—RPCI"
+    - "Biospecimen Core Resource—VARI"
+    - "Brain Bank Repository—University of Miami Brain Endowment Bank"
+    - "Leidos Biomedical—Project Management"
+    - "ELSI Study"
+    - "Genome Browser Data Integration &Visualization—EBI"
+    - "Genome Browser Data Integration &Visualization—UCSC Genomics Institute, University of California Santa Cruz"
+    - "Ira M Hall"
+    - "Alexis Battle#"
+    - "Stephen B Montgomery#"
 
 - id: doi:10.1101/gr.216754.116
   type: paper
@@ -269,6 +525,12 @@
     - GTEx
     - trans-eQTL
     - Mediation analysis
+  authors:
+    - "Fan Yang"
+    - "Jiebiao Wang"
+    - "GTEx Consortium"
+    - "Brandon L Pierce#"
+    - "Lin S Chen#"
 
 - id: doi:10.1038/ng.3969
   type: paper
@@ -293,6 +555,20 @@
     - THO complex
     - Synapse development
     - Dopamine neurons
+  authors:
+    - "Celine I Maeder"
+    - "Jae-Ick Kim"
+    - "Xing Liang"
+    - "Konstantin Kaganovsky"
+    - "Ao Shen"
+    - "<b>Qin Li</b>"
+    - "Zhaoyu Li"
+    - "Sui Wang"
+    - "X Z Shawn Xu"
+    - "Jin Billy Li"
+    - "Yang Kevin Xiang"
+    - "Jun B Ding#"
+    - "Kang Shen#"
 
 - id: doi:10.1038/s41587-019-0013-6
   type: paper
@@ -311,6 +587,16 @@
     - RNA editing
     - Drosophila
     - Neurons
+  authors:
+    - "Anne L Sapiro*"
+    - "Anat Shmueli*"
+    - "Gilbert Lee Henry"
+    - "<b>Qin Li</b>"
+    - "Tali Shalit"
+    - "Orly Yaron"
+    - "Yoav Paas"
+    - "Jin Billy Li#"
+    - "Galit Shohat-Ophir#"
 
 - id: doi:10.1038/s41593-019-0463-7
   type: paper
@@ -319,6 +605,19 @@
     - RNA editing
     - Schizophrenia
     - Genetic variation
+  authors:
+    - "Michael S Breen#"
+    - "Amanda Dobbyn"
+    - "<b>Qin Li</b>"
+    - "Panos Roussos"
+    - "Gabriel E Hoffman"
+    - "Eli Stahl"
+    - "Andrew Chess"
+    - "Pamela Sklar"
+    - "Jin Billy Li"
+    - "Bernie Devlin"
+    - "Joseph D Buxbaum#"
+    - "CommonMind Consortium"
 
 - id: doi:10.1016/j.celrep.2020.107654
   type: paper
@@ -344,6 +643,41 @@
     - GTEx
     - eQTL
     - Cell type specificity
+  authors:
+    - "Sarah Kim-Hellmuth*#"
+    - "François Aguet*"
+    - "Meritxell Oliva"
+    - "Manuel Muñoz-Aguirre"
+    - "Silva Kasela"
+    - "Valentin Wucher"
+    - "Stephane E Castel"
+    - "Andrew R Hamel"
+    - "Ana Viñuela"
+    - "Amy L Roberts"
+    - "Serghei Mangul"
+    - "Xiaoquan Wen"
+    - "Gao Wang"
+    - "Alvaro N Barbeira"
+    - "Diego Garrido-Martín"
+    - "Brian B Nadel"
+    - "Yuxin Zou"
+    - "Rodrigo Bonazzola"
+    - "Jie Quan"
+    - "Andrew Brown"
+    - "Angel Martinez-Perez"
+    - "José Manuel Soria"
+    - "GTEx Consortium"
+    - "Gad Getz"
+    - "Emmanouil T Dermitzakis"
+    - "Kerrin S Small"
+    - "Matthew Stephens"
+    - "Hualin S Xi"
+    - "Hae Kyung Im"
+    - "Roderic Guigó"
+    - "Ayellet V Segrè"
+    - "Barbara E Stranger"
+    - "Kristin G Ardlie"
+    - "Tuuli Lappalainen#"
 
 - id: doi:10.1016/j.cell.2020.08.036
   type: paper
@@ -359,4 +693,33 @@
     - GTEx
     - lncRNA
     - Complex disease
+  authors:
+    - "Olivia M de Goede#"
+    - "Daniel C Nachun"
+    - "Nicole M Ferraro"
+    - "Michael J Gloudemans"
+    - "Abhiram S Rao"
+    - "Craig Smail"
+    - "Tiffany Y Eulalio"
+    - "François Aguet"
+    - "Bernard Ng"
+    - "Jishu Xu"
+    - "Alvaro N Barbeira"
+    - "Stephane E Castel"
+    - "Sarah Kim-Hellmuth"
+    - "YoSon Park"
+    - "Alexandra J Scott"
+    - "Benjamin J Strober"
+    - "GTEx Consortium"
+    - "Christopher D Brown"
+    - "Xiaoquan Wen"
+    - "Ira M Hall"
+    - "Alexis Battle"
+    - "Tuuli Lappalainen"
+    - "Hae Kyung Im"
+    - "Kristin G Ardlie"
+    - "Sara Mostafavi"
+    - "Thomas Quertermous"
+    - "Karla Kirkegaard"
+    - "Stephen B Montgomery#"
 

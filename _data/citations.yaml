@@ -106,8 +106,8 @@
 - id: doi:10.1038/s41467-025-57556-5
   title: "Structure-function relationship of ASH1L and histone H3K36 and H3K4 methylation"
   authors:
-  - "Kendra R Vann"
-  - "Rajal Sharma"
+  - "Kendra R Vann*"
+  - "Rajal Sharma*"
   - "Chih-Chao Hsu"
   - "Maeva Devoucoux"
   - "Adam H Tencer"
@@ -135,8 +135,8 @@
   - "Michael L Cleary"
   - "Jacques Côté"
   - "Xiaobing Shi"
-  - "Ming-Ming Zhou"
-  - "Tatiana G Kutateladze"
+  - "Ming-Ming Zhou#"
+  - "Tatiana G Kutateladze#"
   publisher: Nature Communications
   date: '2025-03-06'
   link: https://doi.org/10.1038/s41467-025-57556-5
@@ -151,17 +151,17 @@
 - id: doi:10.1038/s41467-026-76741-8
   title: "Alternative tandem transcription initiation links noncoding variants to human disease through translational control"
   authors:
-  - "Xudong Zou"
-  - "Wei Wang"
-  - "Yinuo Wang"
-  - "Hui Chen"
+  - "Xudong Zou*"
+  - "Wei Wang*"
+  - "Yinuo Wang*"
+  - "Hui Chen*"
   - "Xing Li"
   - "Shuxin Chen"
   - "Feihong Weng"
   - "Yangcan Li"
   - "<b>Qin Li</b>"
-  - "Chen Yu"
-  - "Lei Li"
+  - "Chen Yu#"
+  - "Lei Li#"
   publisher: Nature Communications
   date: '2026-08-20'
   link: https://doi.org/10.1038/s41467-026-76741-8
@@ -235,9 +235,9 @@
 - id: doi:10.1161/CIRCRESAHA.125.326277
   title: "Endothelial ADAR1 Deficit Induces the NOCT-IRF7 Axis in Pulmonary Hypertension"
   authors:
-  - "Chen-Shan Chen Woodcock"
-  - "Giovanni Maroli"
-  - "Hyunbum Kim"
+  - "Chen-Shan Chen Woodcock*"
+  - "Giovanni Maroli*"
+  - "Hyunbum Kim*"
   - "Yi Yin Tai"
   - "Ying Tang"
   - "Satoshi Okawa"
@@ -260,9 +260,9 @@
   - "Elena A Goncharova"
   - "Seyed Mehdi Nouraie"
   - "Thomas Bertero"
-  - "Ke Yuan"
-  - "Soni S Pullamsetti"
-  - "Stephen Y Chan"
+  - "Ke Yuan#"
+  - "Soni S Pullamsetti#"
+  - "Stephen Y Chan#"
   publisher: Circulation Research
   date: '2025-12-04'
   link: https://doi.org/10.1161/CIRCRESAHA.125.326277
@@ -278,10 +278,10 @@
 - id: doi:10.1161/CIRCRESAHA.125.326235
   title: "Deficiency of Smooth Muscle Adar1 Exacerbates Vascular Remodeling and Pulmonary Hypertension"
   authors:
-  - "Yunhye Kim"
-  - "Giovanni Maroli"
-  - "Chen-Shan Chen Woodcock"
-  - "Hyunbum Kim"
+  - "Yunhye Kim*"
+  - "Giovanni Maroli*"
+  - "Chen-Shan Chen Woodcock*"
+  - "Hyunbum Kim*"
   - "Yu Liu"
   - "Tim Klouda"
   - "Yan Li"
@@ -304,9 +304,9 @@
   - "Thomas Bertero"
   - "Rajkumar Savai"
   - "Benjamin A Raby"
-  - "Stephen Y Chan"
-  - "Soni S Pullamsetti"
-  - "Ke Yuan"
+  - "Stephen Y Chan#"
+  - "Soni S Pullamsetti#"
+  - "Ke Yuan#"
   publisher: Circulation Research
   date: '2025-10-22'
   link: https://doi.org/10.1161/CIRCRESAHA.125.326235
@@ -348,28 +348,28 @@
 - id: doi:10.1038/s44161-025-00710-5
   title: Smooth muscle expression of RNA editing enzyme ADAR1 controls activation of the RNA sensor MDA5 in atherosclerosis
   authors:
-  - Chad S Weldy
-  - <b>Qin Li</b>
-  - João P Monteiro
-  - Tim S Peters
-  - Hongchao Guo
-  - Drew Galls
-  - Wenduo Gu
-  - Paul P Cheng
-  - Markus Ramste
-  - Daniel Li
-  - Brian T Palmisano
-  - Disha Sharma
-  - Matthew D Worssam
-  - Quanyi Zhao
-  - Amruta Bhate
-  - Ramendra K Kundu
-  - Trieu Nguyen
-  - Michal Mokry
-  - Clint L Miller
-  - Sander W van der Laan
-  - Jin Billy Li
-  - Thomas Quertermous
+  - "Chad S Weldy#"
+  - "<b>Qin Li</b>"
+  - "João P Monteiro"
+  - "Tim S Peters"
+  - "Hongchao Guo"
+  - "Drew Galls"
+  - "Wenduo Gu"
+  - "Paul P Cheng"
+  - "Markus Ramste"
+  - "Daniel Li"
+  - "Brian T Palmisano"
+  - "Disha Sharma"
+  - "Matthew D Worssam"
+  - "Quanyi Zhao"
+  - "Amruta Bhate"
+  - "Ramendra K Kundu"
+  - "Trieu Nguyen"
+  - "Michal Mokry"
+  - "Clint L Miller"
+  - "Sander W van der Laan"
+  - "Jin Billy Li"
+  - "Thomas Quertermous#"
   publisher: Nature Cardiovascular Research
   date: '2025-09-16'
   link: https://doi.org/10.1038/s44161-025-00710-5
@@ -445,16 +445,16 @@
   title: Learning cis-regulatory principles of ADAR-based RNA editing from CRISPR-mediated
     mutagenesis
   authors:
-  - Xin Liu
-  - Tao Sun
-  - Anna Shcherbina
-  - <b>Qin Li</b>
-  - Inga Jarmoskaite
-  - Kalli Kappel
-  - Gokul Ramaswami
-  - Rhiju Das
-  - Anshul Kundaje
-  - Jin Billy Li
+  - "Xin Liu*"
+  - "Tao Sun*"
+  - "Anna Shcherbina*"
+  - "<b>Qin Li</b>"
+  - "Inga Jarmoskaite"
+  - "Kalli Kappel"
+  - "Gokul Ramaswami"
+  - "Rhiju Das"
+  - "Anshul Kundaje#"
+  - "Jin Billy Li#"
   publisher: Nature Communications
   date: '2021-04-12'
   link: https://doi.org/gmhhkk
@@ -492,35 +492,35 @@
 - id: doi:10.1038/nature24041
   title: Dynamic landscape and regulation of RNA editing in mammals
   authors:
-  - Meng How Tan*
-  - <b>Qin Li*</b>
-  - Raghuvaran Shanmugam
-  - Robert Piskol
-  - Jennefer Kohler
-  - Amy N. Young
-  - Kaiwen Ivy Liu
-  - Rui Zhang
-  - Gokul Ramaswami
-  - Kentaro Ariyoshi
-  - Ankita Gupte
-  - Liam P. Keegan
-  - Cyril X. George
-  - Avinash Ramu
-  - Ni Huang
-  - Elizabeth A. Pollina
-  - Dena S. Leeman
-  - Alessandra Rustighi
-  - Y. P. Sharon Goh
-  - Ajay Chawla
-  - Giannino Del Sal
-  - Gary Peltz
-  - Anne Brunet
-  - Donald F. Conrad
-  - Charles E. Samuel
-  - "Mary A. O\u2019Connell"
-  - Carl R. Walkley
-  - Kazuko Nishikura
-  - Jin Billy Li
+  - "Meng How Tan*#"
+  - "<b>Qin Li*</b>"
+  - "Raghuvaran Shanmugam"
+  - "Robert Piskol"
+  - "Jennefer Kohler"
+  - "Amy N. Young"
+  - "Kaiwen Ivy Liu"
+  - "Rui Zhang"
+  - "Gokul Ramaswami"
+  - "Kentaro Ariyoshi"
+  - "Ankita Gupte"
+  - "Liam P. Keegan"
+  - "Cyril X. George"
+  - "Avinash Ramu"
+  - "Ni Huang"
+  - "Elizabeth A. Pollina"
+  - "Dena S. Leeman"
+  - "Alessandra Rustighi"
+  - "Y. P. Sharon Goh"
+  - "Ajay Chawla"
+  - "Giannino Del Sal"
+  - "Gary Peltz"
+  - "Anne Brunet"
+  - "Donald F. Conrad"
+  - "Charles E. Samuel"
+  - "Mary A. O’Connell"
+  - "Carl R. Walkley"
+  - "Kazuko Nishikura"
+  - "Jin Billy Li#"
   publisher: Nature
   date: '2017-10-12'
   link: https://doi.org/gb2qv5
@@ -538,22 +538,22 @@
   title: Ablation of Adar1 in myeloid cells imprints a global antiviral state in the
     lung and heightens early immunity against SARS-CoV-2
   authors:
-  - Julia Z. Adamska
-  - Rohit Verma
-  - Shakti Gupta
-  - Thomas Hagan
-  - Florian Wimmers
-  - Katharine Floyd
-  - <b>Qin Li</b>
-  - Erika V. Valore
-  - Yanli Wang
-  - Meera Trisal
-  - "Jos\xE9 G. Vilches-Moure"
-  - Shankar Subramaniam
-  - Carl R. Walkley
-  - Mehul S. Suthar
-  - Jin Billy Li
-  - Bali Pulendran
+  - "Julia Z. Adamska*"
+  - "Rohit Verma*"
+  - "Shakti Gupta"
+  - "Thomas Hagan"
+  - "Florian Wimmers"
+  - "Katharine Floyd"
+  - "<b>Qin Li</b>"
+  - "Erika V. Valore"
+  - "Yanli Wang"
+  - "Meera Trisal"
+  - "José G. Vilches-Moure"
+  - "Shankar Subramaniam"
+  - "Carl R. Walkley"
+  - "Mehul S. Suthar"
+  - "Jin Billy Li"
+  - "Bali Pulendran"
   publisher: Cell Reports
   date: '2023-01-01'
   link: https://doi.org/gsgk42
@@ -691,10 +691,10 @@
   - "Biospecimen collection:"
   - "Pathology:"
   - "eQTL manuscript working group:"
-  - "Alexis Battle"
-  - "Christopher D Brown"
-  - "Barbara E Engelhardt"
-  - "Stephen B Montgomery"
+  - "Alexis Battle#"
+  - "Christopher D Brown#"
+  - "Barbara E Engelhardt#"
+  - "Stephen B Montgomery#"
   publisher: Nature
   date: '2017-10-11'
   link: https://doi.org/10.1038/nature24277
@@ -709,7 +709,7 @@
 - id: doi:10.1038/nature24265
   title: "Landscape of X chromosome inactivation across human tissues"
   authors:
-  - "Taru Tukiainen"
+  - "Taru Tukiainen#"
   - "Alexandra-Chloé Villani"
   - "Angela Yen"
   - "Manuel A Rivas"
@@ -743,7 +743,7 @@
   - "Aviv Regev"
   - "Kristin G Ardlie"
   - "Nir Hacohen"
-  - "Daniel G MacArthur"
+  - "Daniel G MacArthur#"
   publisher: Nature
   date: '2017-10-11'
   link: https://doi.org/10.1038/nature24265
@@ -757,10 +757,10 @@
 - id: doi:10.1038/nature24267
   title: "The impact of rare variation on gene expression across tissues"
   authors:
-  - "Xin Li"
-  - "Yungil Kim"
-  - "Emily K Tsang"
-  - "Joe R Davis"
+  - "Xin Li*"
+  - "Yungil Kim*"
+  - "Emily K Tsang*"
+  - "Joe R Davis*"
   - "Farhan N Damani"
   - "Colby Chiang"
   - "Gaelen T Hess"
@@ -787,8 +787,8 @@
   - "Genome Browser Data Integration &Visualization—EBI"
   - "Genome Browser Data Integration &Visualization—UCSC Genomics Institute, University of California Santa Cruz"
   - "Ira M Hall"
-  - "Alexis Battle"
-  - "Stephen B Montgomery"
+  - "Alexis Battle#"
+  - "Stephen B Montgomery#"
   publisher: Nature
   date: '2017-10-11'
   link: https://doi.org/10.1038/nature24267
@@ -806,8 +806,8 @@
   - "Fan Yang"
   - "Jiebiao Wang"
   - "GTEx Consortium"
-  - "Brandon L Pierce"
-  - "Lin S Chen"
+  - "Brandon L Pierce#"
+  - "Lin S Chen#"
   publisher: Genome Research
   date: '2017-10-11'
   link: https://doi.org/10.1101/gr.216754.116
@@ -869,8 +869,8 @@
   - "X Z Shawn Xu"
   - "Jin Billy Li"
   - "Yang Kevin Xiang"
-  - "Jun B Ding"
-  - "Kang Shen"
+  - "Jun B Ding#"
+  - "Kang Shen#"
   publisher: Cell
   date: '2018-08-23'
   link: https://doi.org/10.1016/j.cell.2018.07.046
@@ -909,15 +909,15 @@
 - id: doi:10.1073/pnas.1811768116
   title: "Illuminating spatial A-to-I RNA editing signatures within the Drosophila brain"
   authors:
-  - "Anne L Sapiro"
-  - "Anat Shmueli"
+  - "Anne L Sapiro*"
+  - "Anat Shmueli*"
   - "Gilbert Lee Henry"
   - "<b>Qin Li</b>"
   - "Tali Shalit"
   - "Orly Yaron"
   - "Yoav Paas"
-  - "Jin Billy Li"
-  - "Galit Shohat-Ophir"
+  - "Jin Billy Li#"
+  - "Galit Shohat-Ophir#"
   publisher: PNAS
   date: '2019-01-18'
   link: https://doi.org/10.1073/pnas.1811768116
@@ -933,7 +933,7 @@
 - id: doi:10.1038/s41593-019-0463-7
   title: "Global landscape and genetic regulation of RNA editing in cortical samples from individuals with schizophrenia"
   authors:
-  - "Michael S Breen"
+  - "Michael S Breen#"
   - "Amanda Dobbyn"
   - "<b>Qin Li</b>"
   - "Panos Roussos"
@@ -943,7 +943,7 @@
   - "Pamela Sklar"
   - "Jin Billy Li"
   - "Bernie Devlin"
-  - "Joseph D Buxbaum"
+  - "Joseph D Buxbaum#"
   - "CommonMind Consortium"
   publisher: Nature Neuroscience
   date: '2019-08-27'
@@ -998,8 +998,8 @@
 - id: doi:10.1126/science.aaz8528
   title: "Cell type-specific genetic regulation of gene expression across human tissues"
   authors:
-  - "Sarah Kim-Hellmuth"
-  - "François Aguet"
+  - "Sarah Kim-Hellmuth*#"
+  - "François Aguet*"
   - "Meritxell Oliva"
   - "Manuel Muñoz-Aguirre"
   - "Silva Kasela"
@@ -1031,7 +1031,7 @@
   - "Ayellet V Segrè"
   - "Barbara E Stranger"
   - "Kristin G Ardlie"
-  - "Tuuli Lappalainen"
+  - "Tuuli Lappalainen#"
   publisher: Science
   date: '2020-09-11'
   link: https://doi.org/10.1126/science.aaz8528
@@ -1070,7 +1070,7 @@
 - id: doi:10.1016/j.cell.2021.03.050
   title: "Population-scale tissue transcriptomics maps long non-coding RNAs to complex disease"
   authors:
-  - "Olivia M de Goede"
+  - "Olivia M de Goede#"
   - "Daniel C Nachun"
   - "Nicole M Ferraro"
   - "Michael J Gloudemans"
@@ -1097,7 +1097,7 @@
   - "Sara Mostafavi"
   - "Thomas Quertermous"
   - "Karla Kirkegaard"
-  - "Stephen B Montgomery"
+  - "Stephen B Montgomery#"
   publisher: Cell
   date: '2021-04-16'
   link: https://doi.org/10.1016/j.cell.2021.03.050

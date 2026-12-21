@@ -20,19 +20,30 @@
   publisher: Nature Genetics (in press)
   date: '2026-12-20'
   link: https://doi.org/10.65215/LTSpreprints.2026.09.10.000335
+  type: paper
   tags:
-    - Post-transcriptional regulation
+    - Single-cell QTL
+    - RNA editing
+    - Alternative polyadenylation
     - Immune-related diseases
     - Genetic variation
-  type: paper
 
 - id: doi:10.1038/s41467-026-76741-8
   image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-76741-8/MediaObjects/41467_2026_76741_Fig1_HTML.png
   type: paper
+  tags:
+    - Transcription initiation
+    - Noncoding variants
+    - Translational control
+    - Genetic variation
 
 - id: doi:10.1038/s41587-026-03077-5
   image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41587-026-03077-5/MediaObjects/41587_2026_3077_Fig1_HTML.png
   type: paper
+  tags:
+    - Base editing
+    - Functional genomics
+    - Cancer
 
 - id: doi:10.1016/j.isci.2025.114615
   image: https://ars.els-cdn.com/content/image/1-s2.0-S2589004225028767-fx1_lrg.jpg
@@ -47,14 +58,29 @@
     - "Joseph M Salvino"
     - "<b>Qin Li</b>"
     - "Kazuko Nishikura"
+  tags:
+    - ADAR1
+    - RNA editing
+    - Small-molecule inhibitor
+    - Cancer
 
 - id: doi:10.1161/CIRCRESAHA.125.326277
   image: https://www.ahajournals.org/cms/asset/7572407b-762c-4ce0-9d4b-0c42a84f17b8/circresaha.125.326277.fig09.jpg
   type: paper
+  tags:
+    - ADAR1
+    - Pulmonary hypertension
+    - Endothelial cells
+    - IRF7
 
 - id: doi:10.1161/CIRCRESAHA.125.326235
   image: https://www.ahajournals.org/cms/asset/60e80e7b-a58c-4bdb-a95d-786a81fddba3/circresaha.125.326235.fig08.jpg
   type: paper
+  tags:
+    - ADAR1
+    - Pulmonary hypertension
+    - Smooth muscle
+    - Vascular remodeling
 
 - id: doi:10.64898/2026.06.07.730679
   image: https://www.biorxiv.org/content/biorxiv/early/2026/06/07/2026.06.07.730679/F1.large.jpg
@@ -71,6 +97,10 @@
     - "Sun Hur"
     - "<b>Qin Li#</b>"
     - "Roger A Greenberg#"
+  tags:
+    - dsRNA
+    - MDA5
+    - Innate immunity
 
 - id: doi:10.64898/2026.05.26.728043
   image: https://www.biorxiv.org/content/biorxiv/early/2026/05/28/2026.05.26.728043/F1.large.jpg
@@ -85,14 +115,28 @@
     - "Kathy Fange Liu"
     - "<b>Qin Li#</b>"
     - "Roger A Greenberg#"
+  tags:
+    - dsRNA
+    - rDNA
+    - DNA damage
+    - Innate immunity
 
 - id: doi:10.1038/s41467-025-57556-5
   image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-57556-5/MediaObjects/41467_2025_57556_Fig1_HTML.png
   type: paper
+  tags:
+    - ASH1L
+    - Histone methylation
+    - Epigenetics
 
 - id: doi:10.1016/j.celrep.2025.116166
   image: https://ars.els-cdn.com/content/image/1-s2.0-S2211124725009374-fx1_lrg.jpg
   type: paper
+  tags:
+    - IRF7
+    - Alternative splicing
+    - Interferon
+    - Viral infection
 
 - id: doi:10.1038/nature24041
   type: paper
@@ -106,11 +150,11 @@
     #   link: https://github.com/greenelab/meta-review
     # - type: website
     #   link: http://manubot.org/
+  # repo: greenelab/meta-review
   tags:
     - RNA editing
     - ADAR
     - GTEx
-  # repo: greenelab/meta-review
 
 - id: doi:10.1038/s41586-022-05052-x
   type: paper
@@ -129,16 +173,21 @@
     - Jonathan K. Pritchard
     - Stephen B. Montgomery
     - Jin Billy Li
+  # repo: greenelab/meta-review
   tags:
     - RNA editing
     - Autoimmune disease
-    - Genetic variantion
+    - Genetic variation
     - ADAR1
     - MDA5
-  # repo: greenelab/meta-review
 
 - id: doi:10.1038/s41467-021-22489-2
   image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-021-22489-2/MediaObjects/41467_2021_22489_Fig7_HTML.png?as=webp
+  tags:
+    - ADAR
+    - RNA editing
+    - cis-regulation
+    - CRISPR mutagenesis
 
 - id: doi:10.1101/2022.08.29.505707
   image: images/citations/2022_bioRxiv_model.png
@@ -152,4 +201,9 @@
 
 - id: doi:10.1016/j.celrep.2023.112038
   image: https://www.cell.com/cms/attachment/684f3ebf-2d3d-4931-82f8-9786f7238621/fx1.jpg
+  tags:
+    - ADAR1
+    - Myeloid cells
+    - SARS-CoV-2
+    - Antiviral immunity
 

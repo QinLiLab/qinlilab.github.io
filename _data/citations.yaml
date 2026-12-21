@@ -28,7 +28,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-  image: images/citations/journal-nature-genetics.png
+  image: images/citations/2026_atlas_umap.png
 - id: doi:10.64898/2026.06.07.730679
   title: "Identification of highly immunogenic endogenous dsRNAs from cellular MDA5 filaments"
   authors:

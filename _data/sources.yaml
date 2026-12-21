@@ -25,6 +25,35 @@
     - Genetic variation
   type: paper
 
+- id: doi:10.1038/s41467-026-76741-8
+  type: paper
+
+- id: doi:10.1038/s41587-026-03077-5
+  type: paper
+
+- id: doi:10.1016/j.isci.2025.114615
+  type: paper
+
+- id: doi:10.1161/CIRCRESAHA.125.326277
+  type: paper
+
+- id: doi:10.1161/CIRCRESAHA.125.326235
+  type: paper
+
+- id: doi:10.64898/2026.06.07.730679
+  type: paper
+  publisher: bioRxiv
+
+- id: doi:10.64898/2026.05.26.728043
+  type: paper
+  publisher: bioRxiv
+
+- id: doi:10.1038/s41467-025-57556-5
+  type: paper
+
+- id: doi:10.1016/j.celrep.2025.116166
+  type: paper
+
 - id: doi:10.1038/nature24041
   type: paper
   description:

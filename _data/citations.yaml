@@ -28,6 +28,243 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.64898/2026.06.07.730679
+  title: "Identification of highly immunogenic endogenous dsRNAs from cellular MDA5 filaments"
+  authors:
+  - "Jie Chen"
+  - "ZongChao Mo"
+  - "Sixing Chen"
+  - "Xi Wang"
+  - "Tiffany Hsu"
+  - "Celia Torres"
+  - "Kathy Fange Liu"
+  - "Sun Hur"
+  - "<u>Qin Li</u>"
+  - "Roger A Greenberg"
+  publisher: bioRxiv
+  date: '2026-06-08'
+  link: https://doi.org/10.64898/2026.06.07.730679
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.05.26.728043
+  title: "rDNA breaks activate dsRNA pattern recognition through sense-antisense transcription"
+  authors:
+  - "Jie Chen"
+  - "Sangin Kim"
+  - "Sixing Chen"
+  - "Zongchao Mo"
+  - "Yiyang Jiang"
+  - "Kathy Fange Liu"
+  - "<u>Qin Li</u>"
+  - "Roger A Greenberg"
+  publisher: bioRxiv
+  date: '2026-05-28'
+  link: https://doi.org/10.64898/2026.05.26.728043
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.celrep.2025.116166
+  title: "Alternatively spliced isoforms of IRF7 differentially regulate interferon expression to tune response to viral infection"
+  authors:
+  - "Asmita Panthi"
+  - "Max B Ferretti"
+  - "Olivia Howard"
+  - "Swechha Mainali Pokharel"
+  - "Rhiannon McCracken"
+  - "Simon Boudreault"
+  - "Mathieu Quesnel-Vallieres"
+  - "<u>Qin Li</u>"
+  - "Sara Cherry"
+  - "Kristen W Lynch"
+  publisher: Cell Reports
+  date: '2025-08-19'
+  link: https://doi.org/10.1016/j.celrep.2025.116166
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41467-025-57556-5
+  title: "Structure-function relationship of ASH1L and histone H3K36 and H3K4 methylation"
+  authors:
+  - "Kendra R Vann"
+  - "Rajal Sharma"
+  - "Chih-Chao Hsu"
+  - "Maeva Devoucoux"
+  - "Adam H Tencer"
+  - "Lei Zeng"
+  - "Kevin Lin"
+  - "Li Zhu"
+  - "<u>Qin Li</u>"
+  - "Catherine Lachance"
+  - "Ruben Rosas Ospina"
+  - "Qiong Tong"
+  - "Ka Lung Cheung"
+  - "Shuai Yang"
+  - "Soumi Biswas"
+  - "Hongwen Xuan"
+  - "Jovylyn Gatchalian"
+  - "Lorena Alamillo"
+  - "Jianlong Wang"
+  - "Suk Min Jang"
+  - "Brianna J Klein"
+  - "Yue Lu"
+  - "Patricia Ernst"
+  - "Brian D Strahl"
+  - "Scott B Rothbart"
+  - "Martin J Walsh"
+  - "Michael L Cleary"
+  - "Jacques Côté"
+  - "Xiaobing Shi"
+  - "Ming-Ming Zhou"
+  - "Tatiana G Kutateladze"
+  publisher: Nature Communications
+  date: '2025-03-06'
+  link: https://doi.org/10.1038/s41467-025-57556-5
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41467-026-76741-8
+  title: "Alternative tandem transcription initiation links noncoding variants to human disease through translational control"
+  authors:
+  - "Xudong Zou"
+  - "Wei Wang"
+  - "Yinuo Wang"
+  - "Hui Chen"
+  - "Xing Li"
+  - "Shuxin Chen"
+  - "Feihong Weng"
+  - "Yangcan Li"
+  - "<u>Qin Li</u>"
+  - "Chen Yu"
+  - "Lei Li"
+  publisher: Nature Communications
+  date: '2026-08-20'
+  link: https://doi.org/10.1038/s41467-026-76741-8
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41587-026-03077-5
+  title: "Inducible, split base editors for in vivo cancer functional genomics"
+  authors:
+  - "Diqiu Ren"
+  - "Shangshang Wang"
+  - "Keisuke Yamada"
+  - "Yuqiao Liu"
+  - "Robert Hapke"
+  - "Aktan Alpsoy"
+  - "Yugong Ho"
+  - "Canjing Zhang"
+  - "Yemin Lan"
+  - "Shuo Zhang"
+  - "Joseph P Milazzo"
+  - "Ruchi Lohia"
+  - "Kiara N Berríos"
+  - "Yongjun Li"
+  - "Evan W Weber"
+  - "<u>Qin Li</u>"
+  - "Christopher R Vakoc"
+  - "Andy J Minn"
+  - "Rahul M Kohli"
+  - "Junwei Shi"
+  publisher: Nature Biotechnology
+  date: '2026-04-15'
+  link: https://doi.org/10.1038/s41587-026-03077-5
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.isci.2025.114615
+  title: "Identification of ADAR1i-124: The first effective A-to-I RNA editing inhibitor with promising cancer therapeutic potential"
+  authors:
+  - "Moeko Minakuchi"
+  - "Haoran Zhang"
+  - "Joel Cassel"
+  - "Yusuke Shiromoto"
+  - "Jessie Villanueva"
+  - "Emmanuel Skordalakes"
+  - "Joseph M Salvino"
+  - "<u>Qin Li</u>"
+  - "Kazuko Nishikura"
+  publisher: iScience
+  date: '2026-01-02'
+  link: https://doi.org/10.1016/j.isci.2025.114615
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1161/CIRCRESAHA.125.326277
+  title: "Endothelial ADAR1 Deficit Induces the NOCT-IRF7 Axis in Pulmonary Hypertension"
+  authors:
+  - "Chen-Shan Chen Woodcock"
+  - "Giovanni Maroli"
+  - "Hyunbum Kim"
+  - "Yi Yin Tai"
+  - "Ying Tang"
+  - "Satoshi Okawa"
+  - "Rami Homsi"
+  - "Yunhye Kim"
+  - "Shu-Ting Cho"
+  - "Siyi Jiang"
+  - "Caroline Chauvet"
+  - "Bing Wang"
+  - "Yassmin Al Aaraj"
+  - "Robert Lafyatis"
+  - "Rajan Saggar"
+  - "John Sembrat"
+  - "Qingde Wang"
+  - "<u>Qin Li</u>"
+  - "Andrea L Frump"
+  - "Tim Lahm"
+  - "Alexandra L McCubbrey"
+  - "Tatiana V Kudryashova"
+  - "Elena A Goncharova"
+  - "Seyed Mehdi Nouraie"
+  - "Thomas Bertero"
+  - "Ke Yuan"
+  - "Soni S Pullamsetti"
+  - "Stephen Y Chan"
+  publisher: Circulation Research
+  date: '2025-12-04'
+  link: https://doi.org/10.1161/CIRCRESAHA.125.326277
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1161/CIRCRESAHA.125.326235
+  title: "Deficiency of Smooth Muscle Adar1 Exacerbates Vascular Remodeling and Pulmonary Hypertension"
+  authors:
+  - "Yunhye Kim"
+  - "Giovanni Maroli"
+  - "Chen-Shan Chen Woodcock"
+  - "Hyunbum Kim"
+  - "Yu Liu"
+  - "Tim Klouda"
+  - "Yan Li"
+  - "<u>Qin Li</u>"
+  - "Yuan Hao"
+  - "Valerie Schumacher"
+  - "Helena A Turton"
+  - "A A Roger Thompson"
+  - "Mario Looso"
+  - "Carsten Kuenne"
+  - "Chanil Valasarajan"
+  - "Clemens Ruppert"
+  - "Theodore Avolio"
+  - "Ying Tang"
+  - "Yi-Yin Tai"
+  - "Tatiana V Kudryashova"
+  - "Elena A Goncharova"
+  - "Joseph C Wu"
+  - "Jin Billy Li"
+  - "Thomas Bertero"
+  - "Rajkumar Savai"
+  - "Benjamin A Raby"
+  - "Stephen Y Chan"
+  - "Soni S Pullamsetti"
+  - "Ke Yuan"
+  publisher: Circulation Research
+  date: '2025-10-22'
+  link: https://doi.org/10.1161/CIRCRESAHA.125.326235
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1038/s41588-025-02430-9
   title: ADAR1 editing is necessary for only a small subset of cytosolic dsRNAs to evade MDA5-mediated autoimmunity
   authors:

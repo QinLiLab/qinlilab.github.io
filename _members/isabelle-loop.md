@@ -1,7 +1,7 @@
 ---
 name: Isabelle Loop
 role: rotation
-group: current
+group: alumni
 aliases:
   - Isabelle Loop
   - I. Loop

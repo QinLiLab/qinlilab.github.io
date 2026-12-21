@@ -37,6 +37,16 @@
 - id: doi:10.1016/j.isci.2025.114615
   image: https://ars.els-cdn.com/content/image/1-s2.0-S2589004225028767-fx1_lrg.jpg
   type: paper
+  authors:
+    - "Moeko Minakuchi*"
+    - "<b>Haoran Zhang*</b>"
+    - "Joel Cassel"
+    - "Yusuke Shiromoto"
+    - "Jessie Villanueva"
+    - "Emmanuel Skordalakes"
+    - "Joseph M Salvino"
+    - "<b>Qin Li</b>"
+    - "Kazuko Nishikura"
 
 - id: doi:10.1161/CIRCRESAHA.125.326277
   image: https://www.ahajournals.org/cms/asset/7572407b-762c-4ce0-9d4b-0c42a84f17b8/circresaha.125.326277.fig09.jpg

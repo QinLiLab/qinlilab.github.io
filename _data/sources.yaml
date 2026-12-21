@@ -2,9 +2,9 @@
   image: images/citations/journal-nature-genetics.png
   title: Atlas of cell type-specific post-transcriptional genetic impacts in immune-related diseases
   authors:
-    - "Ting Zhang#"
-    - "Hui Chen#"
-    - "Shuxin Chen#"
+    - "Ting Zhang*"
+    - "Hui Chen*"
+    - "Shuxin Chen*"
     - "Ruofan Ding"
     - "Dinglin Luo"
     - "Xudong Zou"
@@ -15,8 +15,8 @@
     - "Jian Yang"
     - "Gao Wang"
     - "Stephen Montgomery"
-    - "<u>Qin Li*</u>"
-    - "Lei Li*"
+    - "<u>Qin Li#</u>"
+    - "Lei Li#"
   publisher: Nature Genetics (in press)
   date: '2026-12-20'
   link: https://doi.org/10.65215/LTSpreprints.2026.09.10.000335
@@ -59,8 +59,8 @@
     - "Celia Torres"
     - "Kathy Fange Liu"
     - "Sun Hur"
-    - "<u>Qin Li*</u>"
-    - "Roger A Greenberg*"
+    - "<u>Qin Li#</u>"
+    - "Roger A Greenberg#"
 
 - id: doi:10.64898/2026.05.26.728043
   image: images/citations/journal-biorxiv.png
@@ -73,8 +73,8 @@
     - "<b>Zongchao Mo</b>"
     - "Yiyang Jiang"
     - "Kathy Fange Liu"
-    - "<u>Qin Li*</u>"
-    - "Roger A Greenberg*"
+    - "<u>Qin Li#</u>"
+    - "Roger A Greenberg#"
 
 - id: doi:10.1038/s41467-025-57556-5
   image: images/citations/journal-nature-communications.png

@@ -28,6 +28,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-nature-genetics.png
 - id: doi:10.64898/2026.06.07.730679
   title: "Identification of highly immunogenic endogenous dsRNAs from cellular MDA5 filaments"
   authors:
@@ -47,6 +48,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-biorxiv.png
 - id: doi:10.64898/2026.05.26.728043
   title: "rDNA breaks activate dsRNA pattern recognition through sense-antisense transcription"
   authors:
@@ -64,6 +66,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-biorxiv.png
 - id: doi:10.1016/j.celrep.2025.116166
   title: "Alternatively spliced isoforms of IRF7 differentially regulate interferon expression to tune response to viral infection"
   authors:
@@ -83,6 +86,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-cell-reports.png
 - id: doi:10.1038/s41467-025-57556-5
   title: "Structure-function relationship of ASH1L and histone H3K36 and H3K4 methylation"
   authors:
@@ -123,6 +127,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-nature-communications.png
 - id: doi:10.1038/s41467-026-76741-8
   title: "Alternative tandem transcription initiation links noncoding variants to human disease through translational control"
   authors:
@@ -143,6 +148,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-nature-communications.png
 - id: doi:10.1038/s41587-026-03077-5
   title: "Inducible, split base editors for in vivo cancer functional genomics"
   authors:
@@ -172,6 +178,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-nature-biotechnology.png
 - id: doi:10.1016/j.isci.2025.114615
   title: "Identification of ADAR1i-124: The first effective A-to-I RNA editing inhibitor with promising cancer therapeutic potential"
   authors:
@@ -190,6 +197,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-iscience.png
 - id: doi:10.1161/CIRCRESAHA.125.326277
   title: "Endothelial ADAR1 Deficit Induces the NOCT-IRF7 Axis in Pulmonary Hypertension"
   authors:
@@ -227,6 +235,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-circulation-research.png
 - id: doi:10.1161/CIRCRESAHA.125.326235
   title: "Deficiency of Smooth Muscle Adar1 Exacerbates Vascular Remodeling and Pulmonary Hypertension"
   authors:
@@ -265,6 +274,7 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-circulation-research.png
 - id: doi:10.1038/s41588-025-02430-9
   title: ADAR1 editing is necessary for only a small subset of cytosolic dsRNAs to evade MDA5-mediated autoimmunity
   authors:
@@ -316,6 +326,7 @@
   orcid: 0000-0002-8948-2717
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-nature-cardiovascular-research.png
 - id: doi:10.1126/sciimmunol.adk0412
   title: GGNBP2 regulates MDA5 sensing triggered by self double-stranded RNA following loss of ADAR1 editing
   authors:
@@ -339,6 +350,7 @@
   orcid: 0000-0002-8948-2717
   plugin: sources.py
   file: sources.yaml
+  image: images/citations/journal-science-immunology.png
 - id: doi:10.1038/s41586-022-05052-x
   title: RNA editing underlies genetic risk of common inflammatory diseases
   authors:
@@ -406,6 +418,7 @@
   orcid: 0000-0002-8948-2717
   plugin: orcid.py
   file: orcid.yaml
+  image: images/citations/journal-cell-reports.png
 - id: doi:10.1038/nature24041
   title: Dynamic landscape and regulation of RNA editing in mammals
   authors:

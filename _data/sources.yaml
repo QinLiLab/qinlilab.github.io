@@ -1,4 +1,5 @@
 - id: doi:10.65215/LTSpreprints.2026.09.10.000335
+  image: images/citations/journal-nature-genetics.png
   title: Atlas of cell type-specific post-transcriptional genetic impacts in immune-related diseases
   authors:
     - "Ting Zhang#"
@@ -26,21 +27,27 @@
   type: paper
 
 - id: doi:10.1038/s41467-026-76741-8
+  image: images/citations/journal-nature-communications.png
   type: paper
 
 - id: doi:10.1038/s41587-026-03077-5
+  image: images/citations/journal-nature-biotechnology.png
   type: paper
 
 - id: doi:10.1016/j.isci.2025.114615
+  image: images/citations/journal-iscience.png
   type: paper
 
 - id: doi:10.1161/CIRCRESAHA.125.326277
+  image: images/citations/journal-circulation-research.png
   type: paper
 
 - id: doi:10.1161/CIRCRESAHA.125.326235
+  image: images/citations/journal-circulation-research.png
   type: paper
 
 - id: doi:10.64898/2026.06.07.730679
+  image: images/citations/journal-biorxiv.png
   type: paper
   publisher: bioRxiv
   authors:
@@ -56,6 +63,7 @@
     - "Roger A Greenberg*"
 
 - id: doi:10.64898/2026.05.26.728043
+  image: images/citations/journal-biorxiv.png
   type: paper
   publisher: bioRxiv
   authors:
@@ -69,9 +77,11 @@
     - "Roger A Greenberg*"
 
 - id: doi:10.1038/s41467-025-57556-5
+  image: images/citations/journal-nature-communications.png
   type: paper
 
 - id: doi:10.1016/j.celrep.2025.116166
+  image: images/citations/journal-cell-reports.png
   type: paper
 
 - id: doi:10.1038/nature24041
